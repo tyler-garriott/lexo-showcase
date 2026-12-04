@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>SUPABASE_ANON_KEY</key>
+	<string>$(SUPABASE_ANON_KEY)</string>
+	<key>SUPABASE_URL</key>
+	<string>$(SUPABASE_URL)</string>
+	<key>NSCameraUsageDescription</key>
+	<string>Lexo uses the camera to scan ISBN barcodes on books so you can quickly find and add them to your library.</string>
+	<key>UIAppFonts</key>
+	<array>
+		<string>cheria.regular.otf</string>
+		<string>bright-demo.regular.otf</string>
+		<string>Gelasio-Regular.ttf</string>
+		<string>Gelasio-Medium.ttf</string>
+		<string>Gelasio-SemiBold.ttf</string>
+		<string>Gelasio-Bold.ttf</string>
+		<string>Gelasio-Italic.ttf</string>
+		<string>Gelasio-MediumItalic.ttf</string>
+		<string>Gelasio-SemiBoldItalic.ttf</string>
+		<string>Gelasio-BoldItalic.ttf</string>
+		<string>AveriaSerifLibre-Regular.ttf</string>
+		<string>AveriaSerifLibre-Bold.ttf</string>
+		<string>AveriaSerifLibre-BoldItalic.ttf</string>
+		<string>AveriaSerifLibre-Italic.ttf</string>
+		<string>AveriaSerifLibre-Light.ttf</string>
+		<string>AveriaSerifLibre-LightItalic.ttf</string>
+	</array>
+</dict>
+</plist>

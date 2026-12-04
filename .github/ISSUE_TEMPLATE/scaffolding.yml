@@ -1,0 +1,21 @@
+name: Scaffolding
+description: Project setup, infrastructure, or plumbing
+title: "[Setup] "
+labels: ["type:scaffolding"]
+body:
+  - type: textarea
+    attributes:
+      label: Description
+      placeholder: "Set up..."
+    validations:
+      required: true
+
+  - type: textarea
+    attributes:
+      label: Acceptance Criteria
+      placeholder: |
+        - [ ] Project builds
+        - [ ] No secrets committed
+    validations:
+      required: true
+

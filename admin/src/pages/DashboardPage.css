@@ -1,0 +1,162 @@
+.dashboard h2 {
+  margin: 0;
+}
+
+.dashboard-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1.5rem;
+}
+
+/* Side-by-side sections */
+.section-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.section-card {
+  background: #161b22;
+  border: 1px solid #30363d;
+  border-radius: 10px;
+  padding: 1.25rem;
+}
+
+.section-card.full-width {
+  grid-column: 1 / -1;
+}
+
+.section-card h3 {
+  margin: 0 0 1rem;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #8b949e;
+}
+
+.section-subtitle {
+  margin: -0.5rem 0 1rem;
+  color: #8b949e;
+  font-size: 0.85rem;
+}
+
+/* Stat rows */
+.stat-row {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.stat {
+  flex: 1;
+}
+
+.stat-value {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: #e6edf3;
+}
+
+.stat-label {
+  font-size: 0.8rem;
+  color: #8b949e;
+  margin-top: 0.15rem;
+}
+
+/* Post type breakdown */
+.post-types {
+  margin-top: 1rem;
+  border-top: 1px solid #21262d;
+  padding-top: 0.75rem;
+}
+
+.post-type-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.3rem 0;
+  font-size: 0.85rem;
+}
+
+.post-type-label {
+  color: #8b949e;
+}
+
+.post-type-count {
+  color: #e6edf3;
+  font-weight: 600;
+}
+
+/* Data quality cards */
+.quality-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.75rem;
+}
+
+.quality-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 1.25rem 1rem;
+  background: #0d1117;
+  border: 1px solid #30363d;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: border-color 0.15s, background 0.15s;
+}
+
+.quality-card:hover {
+  background: #21262d;
+}
+
+.quality-card.ok {
+  border-color: #238636;
+}
+
+.quality-card.ok .quality-value {
+  color: #3fb950;
+}
+
+.quality-card.warning {
+  border-color: #d29922;
+}
+
+.quality-card.warning .quality-value {
+  color: #d29922;
+}
+
+.quality-value {
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.quality-label {
+  font-size: 0.8rem;
+  color: #8b949e;
+  margin-top: 0.25rem;
+}
+
+/* Shared */
+.refresh-btn {
+  padding: 0.5rem 1.25rem;
+  background: #21262d;
+  color: #e6edf3;
+  border: 1px solid #30363d;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.refresh-btn:hover {
+  background: #30363d;
+}
+
+@media (max-width: 700px) {
+  .section-row {
+    grid-template-columns: 1fr;
+  }
+  .quality-grid {
+    grid-template-columns: 1fr;
+  }
+}

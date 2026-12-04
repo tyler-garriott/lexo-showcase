@@ -1,0 +1,68 @@
+name: Feature
+description: User-facing feature or interaction
+title: "[Feature] "
+labels: ["type:feature"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Describe a single user-facing feature or flow.
+        Keep scope small and implementation-agnostic.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem / Goal
+      description: What user problem does this solve?
+      placeholder: "Users need a way to..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      description: What is explicitly in and out of scope?
+      placeholder: |
+        In scope:
+        - ...
+        
+        Out of scope:
+        - ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance Criteria
+      description: How do we know this is done?
+      placeholder: |
+        - [ ] User can...
+        - [ ] UI updates when...
+    validations:
+      required: true
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - iOS
+        - Backend
+        - Design
+        - Cross-cutting
+    validations:
+      required: true
+
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Priority
+      options:
+        - High
+        - Medium
+        - Low
+    validations:
+      required: true
+

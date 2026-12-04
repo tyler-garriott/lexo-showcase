@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Lexo Discussion
+    url: https://github.com/your-org/lexo/discussions
+    about: Use for open-ended discussion or brainstorming

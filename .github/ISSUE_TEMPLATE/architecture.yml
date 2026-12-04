@@ -1,0 +1,40 @@
+name: Architecture / Design Decision
+description: System-level decisions or constraints
+title: "[Architecture] "
+labels: ["type:architecture"]
+body:
+  - type: textarea
+    attributes:
+      label: Decision to Make
+      description: What decision needs to be made?
+      placeholder: "We need to decide whether..."
+    validations:
+      required: true
+
+  - type: textarea
+    attributes:
+      label: Options Considered
+      description: List viable alternatives
+      placeholder: |
+        Option A:
+        Option B:
+    validations:
+      required: true
+
+  - type: textarea
+    attributes:
+      label: Constraints
+      description: Technical or product constraints
+      placeholder: |
+        - Time
+        - Platform
+        - Security
+    validations:
+      required: true
+
+  - type: textarea
+    attributes:
+      label: Decision Outcome
+      description: Fill in once resolved
+      placeholder: "We decided to..."
+

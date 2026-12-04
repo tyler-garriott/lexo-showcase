@@ -1,0 +1,34 @@
+# Xcode
+DerivedData/
+*.xcuserstate
+*.xcodeproj/xcuserdata/
+*.xcworkspace/xcuserdata/
+*.xcscmblueprint
+build/
+*.ipa
+
+# Swift Package Manager
+.build/
+Packages/
+Package.resolved
+
+# Environment / secrets
+.env
+.env.*
+supabase/.temp/
+supabase/.env
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+
+# Secrets
+ios/lexo/Config.secret.xcconfig
+
+# Node Stuff
+node_modules
+dist
+.env
+*.tsbuildinfo

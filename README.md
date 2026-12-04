@@ -4,9 +4,9 @@
 
 Lexo helps readers build a reading habit. You time your reading sessions, log page progress, keep a daily streak, scan books in with the camera, and share reviews and updates with friends in a social feed.
 
-Lexo was built by a six-person team for EECS 401/402 Senior Design at the University of Tennessee (2026). This repository is a public snapshot of our private team repo. It is shared as a portfolio piece, with credentials removed.
+Lexo was built by a six-person team for EECS 401/402 Senior Design at the University of Tennessee (2026). This repository is a public snapshot of our private team repo. It is shared as a portfolio, with credentials removed.
 
-> **My role (Tyler Garriott):** I worked mostly on the iOS client. I built the reading-session system and its Live Activity / Dynamic Island, the multi-book barcode scanner, the social layer (posts, reviews, likes, threaded comments), and the Supabase integration behind most of these features. The sections below describe that work in detail.
+> **My role:** I worked mostly on the iOS client. I built the reading-session system and its Live Activity / Dynamic Island, the multi-book barcode scanner, the social layer (posts, reviews, likes, threaded comments), and the Supabase integration behind most of these features.
 
 ---
 
